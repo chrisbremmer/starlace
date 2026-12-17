@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-starlace-ab63e9b7",
+  "title": "Starlace",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-starlace-ab63e9b7-a.gbc",
+      "sha256": "ab63e9b792cfd8255f075e39c2c99323c13a172df529c26085d409957db90d54",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Circuit puzzle"
+  ],
+  "description": "Pink tiles share a single gear. A turn in one corner can solve or break a distant connection.",
+  "controls": [
+    "D-pad moves the cursor and wraps at the edges.",
+    "A rotates a tile clockwise, advances after a win or retries after a loss.",
+    "B undoes the last turn and refunds it.",
+    "Select restarts the current sky.",
+    "Start begins the game."
+  ],
+  "instructions": "Carry golden light from the left beacon to the star on the right in six skies. Empty sockets cannot turn. Finish before the turn meter runs dry.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/starlace",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
